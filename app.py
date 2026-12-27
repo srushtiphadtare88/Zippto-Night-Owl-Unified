@@ -67,7 +67,7 @@ def get_connection():
 
 
 try:
-    con = get_connection()
+    con = get_connection().cursor()
 
 except Exception as error:
     st.error(
