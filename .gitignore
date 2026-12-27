@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.pyc
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+*.env
+
+# Data files - keep private
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Database
+*.db
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# DuckDB database
+
+# Processed data
+*.parquet
+
+# Local configuration and credentials
+.streamlit/config.toml
+*.pem
